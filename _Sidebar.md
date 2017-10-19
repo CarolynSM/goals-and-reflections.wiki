@@ -1,1 +1,1 @@
-Goals and Reflections Sidebar
+[October 2017](
