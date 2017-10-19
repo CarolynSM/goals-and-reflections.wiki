@@ -1,4 +1,4 @@
-Welcome to the goals-and-reflections wiki!
+Welcome to Carolyn's goals-and-reflections wiki!
 
 # October 2017
 
