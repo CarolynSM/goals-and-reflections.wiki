@@ -1,1 +1,1 @@
-[October 2017](
+[October 2017](https://github.com/CarolynSM/goals-and-reflections/wiki/October-2017)
