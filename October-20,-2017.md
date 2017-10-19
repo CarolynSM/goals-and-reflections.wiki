@@ -1,9 +1,7 @@
 **Goals:**
-1. One
-2. Two 
-3. Three
-4. Four
-5. Five
+1. Spend 1 hour researching a new technology (practice assignment from session with Marlena)
+
+
 
 
 ***
