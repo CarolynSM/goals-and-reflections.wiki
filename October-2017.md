@@ -1,0 +1,1 @@
+Goals and reflections from October 2017
